@@ -1,0 +1,2 @@
+# mono-uzbekistan-bot
+clothes
